@@ -1,5 +1,5 @@
 ```
-LogicalKey.GAME_LEFT\n
+LogicalKey.GAME_LEFT
 LogicalKey.GAME_RIGHT
 LogicalKey.GAME_UP
 LogicalKey.GAME_DOWN
