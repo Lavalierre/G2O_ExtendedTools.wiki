@@ -1,4 +1,4 @@
-`
+```
 LogicalKey.GAME_LEFT\n
 LogicalKey.GAME_RIGHT
 LogicalKey.GAME_UP
@@ -26,4 +26,4 @@ LogicalKey.GAME_ACTIONLEFT
 LogicalKey.GAME_ACTIONRIGHT
 LogicalKey.GAME_LAME_POTION
 LogicalKey.GAME_LAME_HEAL
-`
+```
