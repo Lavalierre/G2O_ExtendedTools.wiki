@@ -4,15 +4,15 @@
 ## bool LogicalKey.bind(int logicalId, gameKeyId [, addGameKeyId])
 This function will bind given physical keys to the specific logical key.
 
-### Parameters:
+### Parameters
 * `int` **logicalId** - represents game's logical key id
 * `int` **gameKeyId** - represents physical key id which will binded to the logical key
 * `int` **addGameKeyId** - represents additional physical key id which will binded to the logical key. This parameter is optional.
 
-### Returns:
+### Returns
 * `bool` - returns true on successful bidning, otherwise returns false
 
-### Example:
+### Example
 ```C++
 addEventHandler("onCommand", function(cmd, params)
 {
@@ -27,13 +27,13 @@ addEventHandler("onCommand", function(cmd, params)
 ## bool LogicalKey.unbind(int logicalId)
 This function will remove all bindings from given logical key.
 
-### Parameters:
+### Parameters
 * `int` **logicalId** - represents game's logical key id
 
-### Returns:
+### Returns
 * `bool` - returns true on successful unbidning, otherwise returns false
 
-### Example:
+### Example
 ```C++
 addEventHandler("onCommand", function(cmd, params)
 {
@@ -45,13 +45,13 @@ addEventHandler("onCommand", function(cmd, params)
 ## array[] LogicalKey.get(int logicalId)
 This function will return an array with binded key ids for given logical key.
 
-### Parameters:
+### Parameters
 * `int` **logicalId** - represents game's logical key id
 
-### Returns:
+### Returns
 * `array` - returns an array, which filled with binded physical key ids
 
-### Example:
+### Example
 ```C++
 addEventHandler("onCommand", function(cmd, params)
 {
@@ -67,10 +67,10 @@ addEventHandler("onCommand", function(cmd, params)
 ## void LogicalKey.reset(bool alternative)
 This function will reset bindings to default settings.
 
-### Parameters:
+### Parameters
 * `bool` **alternative** - represents layout: default or alternative.
 
-### Example:
+### Example
 ```C++
 addEventHandler("onCommand", function(cmd, params)
 {
