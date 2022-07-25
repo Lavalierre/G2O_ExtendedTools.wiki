@@ -42,7 +42,7 @@ This function will return item instance which is slotted in the character's hand
 * `int` **handId** - represents character's [hand](https://gothicmultiplayerteam.gitlab.io/docs/script-reference/shared-constants/hand/)
 
 ### Returns
-* `string` - returns item script instance
+* `string` - returns item script instance. If there's no item in the hand, returns `"null"`.
 
 ### Example
 ```C++
