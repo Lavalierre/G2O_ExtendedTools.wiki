@@ -4,7 +4,7 @@
 ## void Player.setOnFloor()
 This function will teleport character to the floor (mesh) wherever it was before.
 
-**NOTE:** This function differs from original _setPlayerOnFloor(int playeridId)_ in that this one doesn't cares of height or if character is above ground or not, and it's working only for local player.
+**NOTE:** This function differs from [original one](https://gothicmultiplayerteam.gitlab.io/docs/script-reference/client-side-functions/player/setPlayerOnFloor/) in that this one doesn't cares of height or if character is above ground or not, and it's working only for local player.
 
 ### Example
 ```C++
